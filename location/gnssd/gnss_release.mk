@@ -4,12 +4,7 @@ $(call soong_config_set_bool,sighandler,coredump,true)
 -include vendor/google/gnss/aidl_service/pixel_gnss_hal.mk
 
 PRODUCT_PACKAGES += \
-    gnssd \
-    android.hardware.gnss-service \
     android.hardware.location.gps.prebuilt.xml
 
 PRODUCT_SOONG_NAMESPACES += \
     device/google/akita/location/gnssd
-
-DEVICE_PRODUCT_COMPATIBILITY_MATRIX_FILE += device/google/gs-common/proprietary/android.hardware.gnss.xml
-DEVICE_PRODUCT_COMPATIBILITY_MATRIX_FILE += device/google/gs-common/proprietary/vendor.google.aam.xml
